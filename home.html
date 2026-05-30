@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Shop - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <span><i class="fas fa-phone-alt"></i> Hubungi Kami : +62 812-3456-7890</span>
+    <span>🌿 Daftar dan dapatkan <strong>DISKON 20%</strong> untuk pembelian pertama. <a href="#">Daftar Sekarang</a></span>
+    <div class="topbar-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+      <span>Beauty Shop.</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn"><i class="fas fa-search"></i></button>
+      <button class="icon-btn"><i class="far fa-heart"></i></button>
+      <button class="icon-btn cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+      <button class="icon-btn"><i class="far fa-user"></i></button>
+    </div>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">🌿 100% Bahan Alami</span>
+      <h1>Cantik Alami,<br /><span>Percaya Diri</span> Setiap Hari</h1>
+      <p>Temukan rangkaian produk kecantikan premium dari bahan-bahan alami pilihan yang merawat kulitmu dengan lembut dan efektif.</p>
+      <div class="hero-btns">
+        <a href="index.html" class="btn-primary"><i class="fas fa-shopping-bag"></i> Belanja Sekarang</a>
+        <a href="#categories" class="btn-outline">Lihat Kategori</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Produk</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>50K+</strong><span>Pelanggan</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80" alt="Beauty Product" onerror="this.src='https://placehold.co/500x500/e8f0ea/2e6b3e?text=Beauty'" />
+        <div class="hero-badge-1"><i class="fas fa-leaf"></i> Natural Ingredients</div>
+        <div class="hero-badge-2">⭐ 4.9 Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories" id="categories">
+    <div class="section-header">
+      <span class="section-tag">Kategori</span>
+      <h2>Belanja <span>Berdasarkan Kategori</span></h2>
+      <p>Pilih kategori produk kecantikan yang kamu butuhkan</p>
+    </div>
+    <div class="categories-grid">
+      <a href="index.html?cat=skin-care" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-spa"></i></div>
+        <h3>Skin Care</h3>
+        <p>48 Produk</p>
+      </a>
+      <a href="index.html?cat=makeup" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-paint-brush"></i></div>
+        <h3>Makeup</h3>
+        <p>36 Produk</p>
+      </a>
+      <a href="index.html?cat=hair-care" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-cut"></i></div>
+        <h3>Hair Care</h3>
+        <p>24 Produk</p>
+      </a>
+      <a href="index.html?cat=body-care" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-hand-sparkles"></i></div>
+        <h3>Body Care</h3>
+        <p>32 Produk</p>
+      </a>
+      <a href="index.html?cat=fragrances" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-wind"></i></div>
+        <h3>Fragrances</h3>
+        <p>18 Produk</p>
+      </a>
+      <a href="index.html?cat=nail-care" class="cat-card">
+        <div class="cat-icon"><i class="fas fa-star"></i></div>
+        <h3>Nail Care</h3>
+        <p>20 Produk</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured">
+    <div class="section-header">
+      <span class="section-tag">Produk Unggulan</span>
+      <h2>Produk <span>Terlaris</span> Kami</h2>
+      <p>Dipilih khusus berdasarkan ulasan terbaik pelanggan kami</p>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+    <div style="text-align:center;margin-top:36px;">
+      <a href="index.html" class="btn-primary"><i class="fas fa-store"></i> Lihat Semua Produk</a>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <span class="promo-tag">Penawaran Spesial</span>
+      <h2>Dapatkan Diskon <span>30%</span> untuk Pembelian Pertama!</h2>
+      <p>Gunakan kode <strong>CANTIK30</strong> saat checkout dan nikmati hemat hingga Rp150.000</p>
+      <a href="index.html" class="btn-white"><i class="fas fa-tag"></i> Klaim Sekarang</a>
+    </div>
+    <div class="promo-img">
+      <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&q=80" alt="Promo" onerror="this.src='https://placehold.co/400x300/2e6b3e/ffffff?text=Promo'" />
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <span class="section-tag">Testimoni</span>
+      <h2>Apa Kata <span>Pelanggan Kami</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Produknya luar biasa! Kulit saya terasa lebih cerah dan lembap setelah 2 minggu pemakaian rutin."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div><strong>Anisa Putri</strong><span>Jakarta</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Akhirnya nemu skincare yang cocok! Teksturnya ringan, cepat meresap, dan wanginya enak banget."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">B</div>
+          <div><strong>Bella Kurnia</strong><span>Bandung</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Pengiriman cepat, packaging rapi, dan produknya original. Pasti beli lagi di Beauty Shop!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">D</div>
+          <div><strong>Dina Maharani</strong><span>Surabaya</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-box-open"></i></div>
+      <div><h4>Gratis Ongkir</h4><p>Untuk pembelian di atas Rp150.000</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-credit-card"></i></div>
+      <div><h4>Pembayaran Mudah</h4><p>Berbagai metode pembayaran tersedia</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+      <div><h4>Layanan 24×7</h4><p>Kami siap melayani setiap saat</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:12px;">
+          <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+          <span>Beauty Shop.</span>
+        </div>
+        <p>Toko kecantikan terpercaya dengan produk-produk berkualitas dari bahan alami pilihan.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="#">Skin Care</a></li>
+          <li><a href="#">Makeup</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+          <li><a href="#">Syarat & Ketentuan</a></li>
+          <li><a href="#">Cara Pemesanan</a></li>
+          <li><a href="#">Hubungi Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Kontak</h4>
+        <p><i class="fas fa-phone-alt"></i> +62 812-3456-7890</p>
+        <p><i class="fas fa-envelope"></i> hello@beautyshop.id</p>
+        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Beauty Shop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

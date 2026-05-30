@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Shop - Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <span><i class="fas fa-phone-alt"></i> Hubungi Kami : +62 812-3456-7890</span>
+    <span>🌿 Daftar dan dapatkan <strong>DISKON 20%</strong> untuk pembelian pertama. <a href="#">Daftar Sekarang</a></span>
+    <div class="topbar-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+      <span>Beauty Shop.</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html" class="active">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn"><i class="fas fa-search"></i></button>
+      <button class="icon-btn"><i class="far fa-heart"></i></button>
+      <button class="icon-btn cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+      <button class="icon-btn"><i class="far fa-user"></i></button>
+    </div>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html" class="active">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Shop</h1>
+    <p class="breadcrumb"><a href="home.html">Home</a> / Shop</p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="shop-main">
+    <aside class="sidebar">
+      <div class="filter-group">
+        <h3>Kategori</h3>
+        <ul class="filter-list">
+          <li><a href="#" data-filter="all" class="active">Semua Produk</a></li>
+          <li><a href="#" data-filter="skin-care">Skin Care</a></li>
+          <li><a href="#" data-filter="makeup">Makeup</a></li>
+          <li><a href="#" data-filter="hair-care">Hair Care</a></li>
+          <li><a href="#" data-filter="fragrances">Fragrances</a></li>
+          <li><a href="#" data-filter="nail-care">Nail Care</a></li>
+          <li><a href="#" data-filter="body-care">Body Care</a></li>
+        </ul>
+      </div>
+      <div class="filter-group">
+        <h3>Jenis Kulit</h3>
+        <ul class="filter-list">
+          <li><a href="#">Normal</a></li>
+          <li><a href="#">Berminyak</a></li>
+          <li><a href="#">Kering</a></li>
+          <li><a href="#">Kombinasi</a></li>
+          <li><a href="#">Sensitif</a></li>
+        </ul>
+      </div>
+      <div class="filter-group">
+        <h3>Harga</h3>
+        <div class="price-range">
+          <div class="price-labels">
+            <span id="priceMin">Rp50.000</span>
+            <span id="priceMax">Rp1.500.000</span>
+          </div>
+          <div class="range-track">
+            <div class="range-fill" id="rangeFill"></div>
+          </div>
+          <input type="range" id="rangeMin" min="0" max="2000000" value="50000" class="range-input" />
+          <input type="range" id="rangeMax" min="0" max="2000000" value="1500000" class="range-input" />
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3>Rating</h3>
+        <ul class="star-filter">
+          <li><label><input type="radio" name="review" /> <span class="stars">★★★★★</span> 5 Bintang</label></li>
+          <li><label><input type="radio" name="review" /> <span class="stars">★★★★☆</span> 4 Bintang</label></li>
+          <li><label><input type="radio" name="review" /> <span class="stars">★★★☆☆</span> 3 Bintang</label></li>
+          <li><label><input type="radio" name="review" /> <span class="stars">★★☆☆☆</span> 2 Bintang</label></li>
+          <li><label><input type="radio" name="review" /> <span class="stars">★☆☆☆☆</span> 1 Bintang</label></li>
+        </ul>
+      </div>
+      <div class="filter-group">
+        <h3>Promosi</h3>
+        <ul class="check-filter">
+          <li><label><input type="checkbox" /> Produk Baru</label></li>
+          <li><label><input type="checkbox" checked /> Terlaris</label></li>
+          <li><label><input type="checkbox" /> Sedang Diskon</label></li>
+        </ul>
+      </div>
+      <div class="filter-group">
+        <h3>Ketersediaan</h3>
+        <ul class="check-filter">
+          <li><label><input type="checkbox" checked /> Tersedia</label></li>
+          <li><label><input type="checkbox" /> Habis</label></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="products-section">
+      <div class="products-toolbar">
+        <span class="result-count" id="resultCount">Menampilkan 1-12 dari <strong>12</strong> produk</span>
+        <div class="toolbar-right">
+          <span class="sort-label">Urutkan :</span>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">Urutan Default</option>
+            <option value="low-high">Harga: Terendah</option>
+            <option value="high-low">Harga: Tertinggi</option>
+            <option value="rating">Rating Terbaik</option>
+          </select>
+        </div>
+      </div>
+      <div class="active-filters">
+        <span class="filter-label">Filter Aktif</span>
+        <div class="filter-tags" id="filterTags">
+          <span class="filter-tag">Harga : Rp50rb - Rp1,5jt <button onclick="removeFilter(this)">×</button></span>
+          <span class="filter-tag">Terlaris <button onclick="removeFilter(this)">×</button></span>
+          <span class="filter-tag">Tersedia <button onclick="removeFilter(this)">×</button></span>
+        </div>
+        <a href="#" class="clear-all" id="clearAllBtn">Hapus Semua</a>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="pagination" id="pagination">
+        <button class="page-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <div id="pageNumbers" style="display:flex;gap:6px;"></div>
+        <button class="page-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </section>
+  </main>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-box-open"></i></div>
+      <div><h4>Gratis Ongkir</h4><p>Untuk pembelian di atas Rp150.000</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-credit-card"></i></div>
+      <div><h4>Pembayaran Mudah</h4><p>Berbagai metode pembayaran tersedia</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+      <div><h4>Layanan 24×7</h4><p>Kami siap melayani setiap saat</p></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

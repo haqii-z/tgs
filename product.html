@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SilkSkin Serum - Beauty Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="product.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <span><i class="fas fa-phone-alt"></i> Hubungi Kami : +62 812-3456-7890</span>
+    <span>🌿 Daftar dan dapatkan <strong>DISKON 20%</strong> untuk pembelian pertama. <a href="#">Daftar Sekarang</a></span>
+    <div class="topbar-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+      <span>Beauty Shop.</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html" class="active">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn"><i class="fas fa-search"></i></button>
+      <button class="icon-btn"><i class="far fa-heart"></i></button>
+      <button class="icon-btn cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+      <button class="icon-btn"><i class="far fa-user"></i></button>
+    </div>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="#">Skin Care</a></li>
+      <li><a href="#">Makeup</a></li>
+      <li><a href="#">Hair Care</a></li>
+      <li><a href="#">Tentang Kami</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Shop</h1>
+    <p class="breadcrumb">
+      <a href="home.html">Home</a> /
+      <a href="index.html">Shop</a> /
+      Detail Produk
+    </p>
+  </section>
+
+  <!-- PRODUCT DETAIL -->
+  <section class="pd-section">
+    <div class="pd-container">
+
+      <!-- GALLERY -->
+      <div class="pd-gallery">
+        <div class="pd-main-img-wrap">
+          <button class="gallery-arrow left" id="galleryPrev"><i class="fas fa-chevron-left"></i></button>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700&q=80"
+               alt="SilkSkin Serum" id="mainImg"
+               onerror="this.src='https://placehold.co/600x600/e8f0ea/2e6b3e?text=Beauty'" />
+          <button class="gallery-arrow right" id="galleryNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="pd-thumbnails" id="thumbnails">
+          <div class="thumb active" data-img="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700&q=80">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=200&q=80" alt="1" onerror="this.src='https://placehold.co/200x200/e8f0ea/2e6b3e?text=1'" />
+          </div>
+          <div class="thumb" data-img="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=200&q=80" alt="2" onerror="this.src='https://placehold.co/200x200/e8f0ea/2e6b3e?text=2'" />
+          </div>
+          <div class="thumb" data-img="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700&q=80">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=200&q=80" alt="3" onerror="this.src='https://placehold.co/200x200/e8f0ea/2e6b3e?text=3'" />
+          </div>
+          <div class="thumb" data-img="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=700&q=80">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=200&q=80" alt="4" onerror="this.src='https://placehold.co/200x200/e8f0ea/2e6b3e?text=4'" />
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="pd-info">
+        <p class="pd-category">Skin Care</p>
+        <div class="pd-title-row">
+          <h1 class="pd-title">SilkSkin Serum</h1>
+          <span class="stock-badge"><i class="fas fa-circle"></i> Tersedia</span>
+        </div>
+
+        <div class="pd-rating">
+          <span class="stars-gold">★★★★★</span>
+          <span class="rating-val">4.8</span>
+          <span class="rating-count">(245 Ulasan)</span>
+        </div>
+
+        <div class="pd-prices">
+          <span class="pd-price-new">Rp720.000</span>
+          <span class="pd-price-old">Rp900.000</span>
+        </div>
+
+        <p class="pd-desc">Serum wajah premium dengan formula ringan yang kaya akan Vitamin C dan Niacinamide. Mencerahkan, melembapkan, dan meratakan warna kulit dalam 14 hari pemakaian rutin.</p>
+
+        <!-- SIZE -->
+        <div class="pd-option-group">
+          <label class="option-label">Ukuran / Volume</label>
+          <div class="size-options" id="sizeOptions">
+            <button class="size-btn active">30 ml</button>
+            <button class="size-btn">60 ml</button>
+            <button class="size-btn">80 ml</button>
+            <button class="size-btn">100 ml</button>
+          </div>
+        </div>
+
+        <!-- QTY + BUTTONS -->
+        <div class="pd-actions">
+          <div class="qty-control">
+            <button class="qty-btn" id="qtyMinus"><i class="fas fa-minus"></i></button>
+            <span class="qty-val" id="qtyVal">1</span>
+            <button class="qty-btn" id="qtyPlus"><i class="fas fa-plus"></i></button>
+          </div>
+          <button class="btn-addcart" id="btnAddCart"><i class="fas fa-shopping-bag"></i> Tambah ke Keranjang</button>
+          <button class="btn-buynow">Beli Sekarang</button>
+          <button class="btn-wish" id="btnWish"><i class="far fa-heart"></i></button>
+        </div>
+
+        <!-- META -->
+        <div class="pd-meta">
+          <div class="meta-row"><span class="meta-key">SKU :</span><span>GRFR85648HGJ</span></div>
+          <div class="meta-row"><span class="meta-key">Tags :</span><span>Skincare, Serum, Vitamin C, Niacinamide</span></div>
+          <div class="meta-row">
+            <span class="meta-key">Bagikan :</span>
+            <div class="share-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABS -->
+  <section class="pd-tabs-section">
+    <div class="pd-tabs-container">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="description">Deskripsi</button>
+        <button class="tab-btn" data-tab="additional">Informasi Tambahan</button>
+        <button class="tab-btn" data-tab="review">Ulasan</button>
+      </div>
+
+      <div class="tab-content active" id="tab-description">
+        <p>SilkSkin Serum adalah serum wajah premium yang diformulasikan khusus dengan bahan-bahan aktif pilihan untuk memberikan hasil terbaik bagi kulit kamu. Mengandung Vitamin C konsentrasi tinggi yang bekerja efektif mencerahkan dan menyamarkan noda hitam.</p>
+        <p>Teksturnya yang ringan dan cepat meresap membuatnya nyaman digunakan setiap hari, baik pagi maupun malam hari. Cocok untuk semua jenis kulit termasuk kulit sensitif.</p>
+        <ul class="desc-list">
+          <li><span class="desc-dot"></span> Mengandung Vitamin C 15% untuk mencerahkan kulit</li>
+          <li><span class="desc-dot"></span> Niacinamide 5% untuk meratakan warna kulit</li>
+          <li><span class="desc-dot"></span> Hyaluronic Acid untuk melembapkan hingga 72 jam</li>
+          <li><span class="desc-dot"></span> Bebas paraben, alkohol, dan pewangi buatan</li>
+          <li><span class="desc-dot"></span> Telah diuji secara dermatologis, aman untuk kulit sensitif</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="tab-additional">
+        <table class="info-table">
+          <tr><td>Berat</td><td>100 g</td></tr>
+          <tr><td>Volume</td><td>30ml, 60ml, 80ml, 100ml</td></tr>
+          <tr><td>Jenis Kulit</td><td>Semua Jenis Kulit</td></tr>
+          <tr><td>Bahan Utama</td><td>Vitamin C 15%, Niacinamide 5%, Hyaluronic Acid</td></tr>
+          <tr><td>Masa Pakai</td><td>24 bulan (belum dibuka)</td></tr>
+          <tr><td>Cara Pakai</td><td>Gunakan 2-3 tetes pagi dan malam setelah toner</td></tr>
+          <tr><td>BPOM</td><td>NA18230101234</td></tr>
+        </table>
+      </div>
+
+      <div class="tab-content" id="tab-review">
+        <div class="review-summary">
+          <div class="review-score">
+            <span class="big-score">4.8</span>
+            <span class="stars-gold big-stars">★★★★★</span>
+            <span class="review-total">Berdasarkan 245 ulasan</span>
+          </div>
+          <div class="review-bars">
+            <div class="bar-row"><span>5 ★</span><div class="bar-track"><div class="bar-fill" style="width:78%"></div></div><span>78%</span></div>
+            <div class="bar-row"><span>4 ★</span><div class="bar-track"><div class="bar-fill" style="width:14%"></div></div><span>14%</span></div>
+            <div class="bar-row"><span>3 ★</span><div class="bar-track"><div class="bar-fill" style="width:5%"></div></div><span>5%</span></div>
+            <div class="bar-row"><span>2 ★</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span>2%</span></div>
+            <div class="bar-row"><span>1 ★</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+          </div>
+        </div>
+        <div class="review-list">
+          <div class="review-card">
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">A</div>
+              <div><strong>Anisa R.</strong><span class="review-date">10 Mei 2025</span></div>
+              <span class="stars-gold" style="margin-left:auto;">★★★★★</span>
+            </div>
+            <p>Produk ini luar biasa! Kulit saya terasa lebih cerah dan lembap setelah pemakaian rutin 2 minggu. Highly recommended!</p>
+          </div>
+          <div class="review-card">
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">B</div>
+              <div><strong>Bella K.</strong><span class="review-date">22 April 2025</span></div>
+              <span class="stars-gold" style="margin-left:auto;">★★★★★</span>
+            </div>
+            <p>Teksturnya ringan dan mudah menyerap. Noda bekas jerawat saya mulai memudar setelah 3 minggu pemakaian. Pasti beli lagi!</p>
+          </div>
+          <div class="review-card">
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">D</div>
+              <div><strong>Dina M.</strong><span class="review-date">15 April 2025</span></div>
+              <span class="stars-gold" style="margin-left:auto;">★★★★☆</span>
+            </div>
+            <p>Bagus banget, kulit jadi lebih glowing. Cuma agak mahal tapi worth it sih karena hasilnya nyata.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED PRODUCTS -->
+  <section class="related-section">
+    <div class="related-container">
+      <p class="related-label">Produk Terkait</p>
+      <h2 class="related-title">Jelajahi <span>Produk Serupa</span></h2>
+      <div class="related-grid" id="relatedGrid"></div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-box-open"></i></div>
+      <div><h4>Gratis Ongkir</h4><p>Untuk pembelian di atas Rp150.000</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-credit-card"></i></div>
+      <div><h4>Pembayaran Mudah</h4><p>Berbagai metode pembayaran tersedia</p></div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+      <div><h4>Layanan 24×7</h4><p>Kami siap melayani setiap saat</p></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
